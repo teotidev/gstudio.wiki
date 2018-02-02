@@ -1,5 +1,12 @@
 # 0.9.x []
 
+# 0.9.52 [02-02-2018]
+
+- Fixed - Load Beatbox Multi sample. (Note: Load Sample has bugs, will get to it)
+- Added - Display - Tempo touch shows bmp popup.
+- Fixed - Mixer - Control values not displaying.
+- Fixed - Mixer - Param and others disabled.
+
 # 0.9.51 [01-31-2018]
 
 - Changed - file extension to .gs
